@@ -119,3 +119,4 @@ day,country,orders,revenue_sek,in_overlap
 2026-12-01,SE,4,1595.11,true
 2026-12-02,SE,2,1021.9,false
 2026-12-03,SE,4,1770.05,false
+2026-12-04,SE,7,3686.8,false
