@@ -133,3 +133,8 @@ day,country,orders,revenue_sek,in_overlap
 2026-12-11,SE,3,1509.9,false
 2026-12-12,NO,1,418,false
 2026-12-12,SE,5,2662.6,false
+2026-12-13,NO,1,498,false
+2026-12-13,SE,10,5240.97,false
+2026-12-14,DK,1,368,false
+2026-12-14,NO,2,1343.95,false
+2026-12-14,SE,10,4994.42,false
