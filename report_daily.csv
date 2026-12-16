@@ -519,3 +519,6 @@ day,country,product_type,revenue_sek,units,orders_with_product,ads_fb_usd,ads_gg
 2026-12-14,SE,Acrylic card,1140.9,3,2,0,0,0,114.09,62.7495,62.7495,false
 2026-12-14,SE,Cushion,418,1,1,0,0,0,41.8,22.99,22.99,false
 2026-12-14,SE,T-shirt,3435.52,7,7,0,0,0,343.552,188.9536,188.9536,false
+2026-12-15,SE,Acrylic card,896,2,2,0,0,0,89.6,49.28,49.28,false
+2026-12-15,SE,Mug,470.95,1,1,0,0,0,47.095,25.9023,25.9023,false
+2026-12-15,SE,T-shirt,3082.75,6,6,0,0,0,308.275,169.5513,169.5513,false
