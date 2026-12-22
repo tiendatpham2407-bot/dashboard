@@ -528,3 +528,4 @@ day,country,product_type,revenue_sek,units,orders_with_product,ads_fb_usd,ads_gg
 2026-12-18,NO,T-shirt,508,1,1,0,0,0,50.8,27.94,27.94,false
 2026-12-18,SE,T-shirt,958.95,2,2,0,0,0,95.895,52.7423,52.7423,false
 2026-12-19,SE,T-shirt,427.66,1,1,0,0,0,42.766,23.5213,23.5213,false
+2026-12-21,SE,T-shirt,448.1,1,1,0,0,0,44.81,24.6455,24.6455,false
