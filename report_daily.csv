@@ -535,3 +535,4 @@ day,country,product_type,revenue_sek,units,orders_with_product,ads_fb_usd,ads_gg
 2026-12-25,SE,Mug,420.95,1,1,0,0,0,42.095,23.1523,23.1523,false
 2026-12-26,NO,T-shirt,448,1,1,0,0,0,44.8,24.64,24.64,false
 2026-12-26,SE,T-shirt,468,1,1,0,0,0,46.8,25.74,25.74,false
+2026-12-30,SE,Mug,398,1,1,0,0,0,39.8,21.89,21.89,false
